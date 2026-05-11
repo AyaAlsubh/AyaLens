@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "694134205868",
+    "project_id": "ayalens-app",
+    "storage_bucket": "ayalens-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694134205868:android:332ac554442fde534f1e09",
+        "android_client_info": {
+          "package_name": "com.example.ayalens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPSizQCZ3J-J8MRoyFifnXHe-lHVWI7HE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
